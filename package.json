@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "test": "node --test",
     "check:levels": "node scripts/verify-levels.mjs",
     "voices": "node scripts/generate-voices.mjs",
     "voices:audition": "node scripts/audition-voices.mjs"
