@@ -14,12 +14,12 @@
     "voices:audition": "node scripts/audition-voices.mjs"
   },
   "dependencies": {
-    "n8ao": "^2.0.1",
-    "postprocessing": "^6.39.5",
+    "n8ao": "^2.1.2",
+    "postprocessing": "^6.39.6",
     "three": "^0.186.1"
   },
   "devDependencies": {
-    "msedge-tts": "^2.0.9",
+    "msedge-tts": "^2.1.1",
     "vite": "^8.3.7"
   }
 }
